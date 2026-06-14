@@ -1,0 +1,21 @@
+# .NET
+bin/
+obj/
+*.db
+*.db-shm
+*.db-wal
+debug_log.txt
+webview2_data/
+
+#Node
+node_modules/
+dist/
+
+#Publish
+publish/
+installer_output/
+FocusTimeApp/
+
+#IDE
+.vs/
+*.user
